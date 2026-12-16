@@ -1,0 +1,84 @@
+{
+  "project": "Display",
+  "version": "2.0",
+  "concept_reference": null,
+  "coordinate_system": {
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "handedness": "right"
+  },
+  "target_engines": [
+    "Blender",
+    "Godot",
+    "Three.js"
+  ],
+  "assets": [
+    {
+      "id": "desk_monitor",
+      "type": "hard-surface",
+      "file": "assets/desk_monitor.glb",
+      "dimensions_m_xyz": [
+        0.6,
+        0.49,
+        0.23
+      ],
+      "tolerance_m": 0.0002,
+      "ground_y_m": 0,
+      "origins_m": {
+        "desk_monitor": [
+          0,
+          0,
+          0
+        ]
+      },
+      "parts": [
+        "housing",
+        "screen",
+        "mount",
+        "base",
+        "stand",
+        "lip",
+        "bezel"
+      ],
+      "materials": [
+        "housing_graphite",
+        "screen_content",
+        "stand_metal",
+        "polished_trim",
+        "bezel_black"
+      ],
+      "screen": {
+        "node": "screen",
+        "material": "screen_content",
+        "aspect": 1.7777777777777777
+      },
+      "max_placed_triangles": 2000,
+      "max_bytes": 1000000,
+      "max_degenerate_triangles": 0,
+      "acceptance": [
+        "Display readable at target distance",
+        "No flicker on changing view",
+        "Original image preserved"
+      ]
+    }
+  ],
+  "placements": [],
+  "animation": {
+    "required": false,
+    "clips": []
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60
+  },
+  "assumptions": [
+    "Measured example for a 0.60 m monitor. Replace with project-specific requirements."
+  ],
+  "quality_gates": {
+    "geometry": "NOT TESTED",
+    "visual": "NOT TESTED",
+    "native_engine": "NOT TESTED"
+  }
+}

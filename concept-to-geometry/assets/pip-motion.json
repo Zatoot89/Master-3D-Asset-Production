@@ -6,9 +6,12 @@
   "moving_node": "Wrist_R",
   "min_travel_m": 0.1,
   "min_rotation_deg": 95,
-  "planted": ["Sole_L", "Sole_R"],
+  "planted": [
+    "Sole_L",
+    "Sole_R"
+  ],
   "ground_y_m": 0,
   "tolerance_m": 0.0005,
-  "contact_band_m": 0.00001,
+  "contact_band_m": 1e-05,
   "min_support_area_m2": 0.001
 }

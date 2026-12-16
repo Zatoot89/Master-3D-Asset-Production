@@ -6,7 +6,7 @@
 
 **[Concept-to-Geometry 2.0 — complete ZIP](releases/Concept-to-Geometry-2.0.zip)** — the authoritative V2.0 distribution with all 24 files: the skill definition, build and QA scripts, references, asset contracts and agent metadata.
 
-The [main skill instructions](concept-to-geometry/SKILL.md) are also browsable directly in this repository. **The executable scripts and detailed references are packaged inside the release ZIP**; extract it first to execute the commands below.
+The [main skill instructions](concept-to-geometry/SKILL.md) are also browsable directly in this repository. **All 24 skill files are also browsable directly in `concept-to-geometry/`**, including scripts, tests and reference guides. The ZIP is a ready-to-install copy.
 
 ## Capabilities
 
@@ -19,7 +19,7 @@ The [main skill instructions](concept-to-geometry/SKILL.md) are also browsable d
 
 ## Quick start
 
-Download and extract the ZIP into this repository root, or simply extract it into a separate working directory. Python 3.10+, NumPy and Pillow are needed for portable testing; Blender 4.3+, Godot 4 and FFmpeg/FFprobe are optional for their respective tasks.
+Clone the repository or download and extract the ZIP into a separate working directory. Python 3.10+, NumPy and Pillow are needed for portable testing; Blender 4.3+, Godot 4 and FFmpeg/FFprobe are optional for their respective tasks.
 
 ```bash
 python -m pip install numpy Pillow
@@ -34,7 +34,7 @@ blender --background --factory-startup --python-exit-code 1 --python concept-to-
 python concept-to-geometry/scripts/studio.py review output/pip/Pip.glb output/pip-qa --spec concept-to-geometry/assets/pip.json --motion concept-to-geometry/assets/pip-motion.json --sheet
 ```
 
-Run these commands after extracting the archive. Optional host checks require the corresponding programs to be installed locally.
+Run these commands from the repository root or from a directory containing the extracted skill. Optional host checks require the corresponding programs to be installed locally.
 
 ## Example — Pip animated character
 
@@ -54,7 +54,9 @@ A stylized robot example with a three-second greeting animation: rigid waving an
 | `concept-to-geometry/SKILL.md` | The main skill instructions |
 | `concept-to-geometry/assets/` | Example measurement and animation contracts |
 | `concept-to-geometry/agents/` | Agent metadata |
-| `releases/Concept-to-Geometry-2.0.zip` | **Complete skill** including scripts and references |
+| `concept-to-geometry/scripts/` | Auditing, building, rendering and regression tests |
+| `concept-to-geometry/references/` | Construction, animation, art direction and release guidance |
+| `releases/Concept-to-Geometry-2.0.zip` | Ready-to-install ZIP of the complete skill |
 | `examples/pip/` | Editable scene, animated GLB and still render |
 
 ## Verification and limitations

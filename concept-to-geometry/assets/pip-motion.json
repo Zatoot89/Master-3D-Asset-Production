@@ -1,14 +1,14 @@
 {
   "clip": "Greeting",
+  "duration_s": 3,
   "fps": 60,
-  "frame_start": 0,
-  "frame_end": 180,
+  "loop": true,
+  "moving_node": "Wrist_R",
+  "min_travel_m": 0.1,
+  "min_rotation_deg": 95,
+  "planted": ["Sole_L", "Sole_R"],
   "ground_y_m": 0,
-  "max_foot_slide_m": 0.001,
-  "feet": [
-    "Sole_L",
-    "Sole_R"
-  ],
-  "sample_count": 181,
-  "foot_contact_area_min_cm2": 15.0
+  "tolerance_m": 0.0005,
+  "contact_band_m": 0.00001,
+  "min_support_area_m2": 0.001
 }

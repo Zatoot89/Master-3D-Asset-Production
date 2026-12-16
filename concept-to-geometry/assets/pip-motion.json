@@ -1,0 +1,14 @@
+{
+  "clip": "Greeting",
+  "fps": 60,
+  "frame_start": 0,
+  "frame_end": 180,
+  "ground_y_m": 0,
+  "max_foot_slide_m": 0.001,
+  "feet": [
+    "Sole_L",
+    "Sole_R"
+  ],
+  "sample_count": 181,
+  "foot_contact_area_min_cm2": 15.0
+}

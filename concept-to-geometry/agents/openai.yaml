@@ -1,0 +1,14 @@
+interface:
+  display_name: Master 3D Asset Production
+  short_description: Build, animate and verify editable 3D assets and scenes
+  default_prompt: Use $concept-to-geometry to build an editable 3D asset, inspect
+    the export from multiple views and verify its dimensions and motion.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,16 +1,25 @@
 # Master 3D Asset Production · V2.0
 
-A reusable production skill for creating, refining, animating and verifying 3D assets with Blender, glTF/GLB and optional Godot validation.
+**Production-oriented AI skill for designing, constructing, animating, inspecting and releasing editable 3D assets.** Built around Blender, Python and glTF/GLB with optional Godot animation checks.
 
-## Highlights
+## Download the complete skill
 
-- Procedural 3D geometry and editable scene handoff.
-- GLB structural audits, dimension/material checks and regression comparison.
-- Animation clip validation and optional rigid-body motion sampling in Godot.
-- Multi-view rendering and re-import checks in Blender.
-- 23 deterministic positive and negative regression tests.
+**[Concept-to-Geometry 2.0 — complete ZIP](releases/Concept-to-Geometry-2.0.zip)** — the authoritative V2.0 distribution with all 24 files: the skill definition, build and QA scripts, references, asset contracts and agent metadata.
+
+The [main skill instructions](concept-to-geometry/SKILL.md) are also browsable directly in this repository. **The executable scripts and detailed references are packaged inside the release ZIP**; extract it first to execute the commands below.
+
+## Capabilities
+
+- **Production workflow:** turn a brief into a scale-aware, editable Blender scene and a separately optimized GLB export.
+- **Geometric QA:** validate mesh indices, bounds, named parts, materials, texture orientation, triangle counts, clip definitions and configured budgets.
+- **Animation verification:** inspect named clips, evaluate rigid contact and foot sliding with optional native Godot sampling.
+- **Visual review:** render multi-angle inspection views and verify Blender re-import.
+- **Regression protection:** compare source revisions and run 23 deterministic positive/negative automated tests.
+- **Honest evidence:** report PASS / FAIL / NOT TESTED / NOT APPLICABLE independently for each gate.
 
 ## Quick start
+
+Download and extract the ZIP into this repository root, or simply extract it into a separate working directory. Python 3.10+, NumPy and Pillow are needed for portable testing; Blender 4.3+, Godot 4 and FFmpeg/FFprobe are optional for their respective tasks.
 
 ```bash
 python -m pip install numpy Pillow
@@ -18,28 +27,42 @@ python concept-to-geometry/scripts/studio.py doctor
 python concept-to-geometry/scripts/test_skill.py
 ```
 
-## Pip — sample character
-
-![Pip example](examples/pip/Pip.png)
-
-The example contains an editable Blender scene, an animated GLB and a preview render. It demonstrates a three-second greeting with rigid-pivot waving and blinking; it does not demonstrate organic skin deformation.
+To rebuild the supplied Pip robot using Blender:
 
 ```bash
 blender --background --factory-startup --python-exit-code 1 --python concept-to-geometry/scripts/build_pip.py -- output/pip --hero
 python concept-to-geometry/scripts/studio.py review output/pip/Pip.glb output/pip-qa --spec concept-to-geometry/assets/pip.json --motion concept-to-geometry/assets/pip-motion.json --sheet
 ```
 
-## Skill instructions
+Run these commands after extracting the archive. Optional host checks require the corresponding programs to be installed locally.
 
-See [`concept-to-geometry/SKILL.md`](concept-to-geometry/SKILL.md) and the supporting `references/` directory. External programs such as Blender, Godot and FFmpeg are optional and must be installed separately; missing checks must be marked **NOT TESTED** rather than passed.
+## Example — Pip animated character
 
-## Layout
+![Pip example render](examples/pip/Pip.png)
 
-- `concept-to-geometry/`: skill instructions, scripts, contracts and reference documentation.
-- `examples/pip/`: one example in `.blend`, `.glb` and `.png` formats.
+A stylized robot example with a three-second greeting animation: rigid waving and blinking, plus grounded soles. Previous checks reported **105,832 triangles**, seven animation channels and 181 sampled motion poses; these are example-specific measurements, not universal guarantees.
 
-## QA boundaries
+- [Animated GLB](examples/pip/Pip.glb)
+- [Editable Blender scene](examples/pip/Pip.blend)
+- [Preview render](examples/pip/Pip.png)
 
-Structural validation cannot independently establish cinematic quality, watertight topology, organic deformation quality, or production runtime performance. Re-run checks in the target environment.
+## Repository layout
 
-Version 2.0 · December 2026
+| Location | Contents |
+|---|---|
+| `README.md` | Overview, prerequisites and quick start |
+| `concept-to-geometry/SKILL.md` | The main skill instructions |
+| `concept-to-geometry/assets/` | Example measurement and animation contracts |
+| `concept-to-geometry/agents/` | Agent metadata |
+| `releases/Concept-to-Geometry-2.0.zip` | **Complete skill** including scripts and references |
+| `examples/pip/` | Editable scene, animated GLB and still render |
+
+## Verification and limitations
+
+23 Python regression tests previously passed on the extracted V2.0 distribution. Blender and Godot native integration require the target runtime. A passed structural or rigid-motion audit alone cannot demonstrate cinematic fidelity, watertight topology, accurate soft-body/skin deformation or runtime frame rate. Preserve the original master and repeat quality checks for each significant revision.
+
+## Suggested GitHub About description
+
+> AI-assisted 3D asset production skill for Blender and GLB: procedural geometry, animation, foot-contact validation, visual QA and reproducible releases.
+
+**Version:** 2.0 · December 2026

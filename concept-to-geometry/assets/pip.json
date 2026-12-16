@@ -1,0 +1,59 @@
+{
+  "project": "Pip",
+  "version": "2.0",
+  "coordinate_system": {
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "handedness": "right"
+  },
+  "assets": [
+    {
+      "id": "pip",
+      "file": "Pip.glb",
+      "parts": [
+        "Pip",
+        "HeadPivot",
+        "Wrist_R",
+        "Blink_L",
+        "Blink_R",
+        "Sole_L",
+        "Sole_R",
+        "Aerial",
+        "Core",
+        "FaceGlass",
+        "Smile"
+      ],
+      "materials": [
+        "Lagoon LED",
+        "Clementine",
+        "Porcelain",
+        "Visor",
+        "Honey brass"
+      ],
+      "ground_y_m": 0,
+      "origins_m": {
+        "Pip": [
+          0,
+          0,
+          0
+        ],
+        "HeadPivot": [
+          0,
+          0.2506,
+          0
+        ]
+      },
+      "tolerance_m": 0.0005,
+      "max_placed_triangles": 120000,
+      "max_bytes": 3500000,
+      "max_degenerate_triangles": 0,
+      "clips": [
+        {
+          "name": "Greeting",
+          "duration_s": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# Blender backups
+*.blend1
+*.blend2
+# Generated artifacts
+output/
+qa/
+renders/
+.cache/
+.DS_Store
